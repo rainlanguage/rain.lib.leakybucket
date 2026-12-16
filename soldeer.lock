@@ -7,7 +7,7 @@ integrity = "fa706c8a7caf3426c90f75e6aafa3224b0a6c899b490800cf6944e4ec42f9344"
 
 [[dependencies]]
 name = "rain-math-float"
-version = "0.3.13"
-url = "https://soldeer-revisions.s3.amazonaws.com/rain-math-float/0_3_13_17-11-2026_20:38:11_rain.math.zip"
-checksum = "ae2fddecf250cb2718636e05e6511e70228bd8811a3303506efa9bb0af19934e"
-integrity = "e0b9cfd9cf19f826b996724a61b078eea9f341183a4cd8f0a8c4e4a5599f7e8c"
+version = "0.3.14"
+url = "https://soldeer-revisions.s3.amazonaws.com/rain-math-float/0_3_14_15-12-2026_13:03:09_rain.math.zip"
+checksum = "912f1dba8d7a944552fa89299cae957c57f40d8e6624da475fe42cd7f1143190"
+integrity = "27387974c3b9a0795ac2f964bd4fd2bd226b03478d2717c44e5c68dbe3f5c313"
